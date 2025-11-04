@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conecta SUS - Histórico Médico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Conecta SUS</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="vacinas.html">Vacinação</a></li>
+                <li><a href="exames.html">Exames</a></li>
+                <li><a href="historico.html" class="active">Histórico</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <h2>Histórico Médico do Paciente</h2>
+        <p>Visualize suas consultas, tratamentos e atendimentos anteriores.</p>
+
+        <section class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-date">20/05/2025</div>
+                <div class="timeline-content">
+                    <h3>Consulta - Clínica Geral</h3>
+                    <p>Rotina anual. Exames solicitados.</p>
+                    <button class="btn-secondary">Ver Detalhes</button>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">15/03/2025</div>
+                <div class="timeline-content">
+                    <h3>Atendimento de Urgência</h3>
+                    <p>Queixa de dor abdominal. Encaminhamento para ultrassom.</p>
+                    <button class="btn-secondary">Ver Detalhes</button>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">07/12/2024</div>
+                <div class="timeline-content">
+                    <h3>Consulta - Cardiologista</h3>
+                    <p>Retorno anual. Sem alterações.</p>
+                    <button class="btn-secondary">Ver Detalhes</button>
+                </div>
+            </div>
+        </section>
+
+        <h3>Registros Detalhados</h3>
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Data</th>
+                    <th>Tipo</th>
+                    <th>Local</th>
+                    <th>Status</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>20/05/2025</td>
+                    <td>Consulta</td>
+                    <td>UBS Central</td>
+                    <td>Finalizado</td>
+                    <td>
+                        <button class="btn-secondary">Ver Resumo</button>
+                        <button class="btn-secondary">Exportar</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>15/03/2025</td>
+                    <td>Urgência</td>
+                    <td>UPA Jardim Brasil</td>
+                    <td>Finalizado</td>
+                    <td>
+                        <button class="btn-secondary">Detalhes</button>
+                        <button class="btn-secondary">Anexos</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>07/12/2024</td>
+                    <td>Consulta</td>
+                    <td>Hospital Regional</td>
+                    <td>Finalizado</td>
+                    <td>
+                        <button class="btn-secondary">Resumo</button>
+                        <button class="btn-secondary">Exportar</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="actions">
+            <button class="btn-primary">Adicionar Registro Manual</button>
+            <button class="btn-primary">Exportar Histórico Completo (PDF)</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 Conecta SUS - Startup Projects.</p>
+    </footer>
+</body>
+</html>
